@@ -36,7 +36,7 @@ const app = express();
 app.use(cors({
   origin: [
     "https://gerring.com",
-    "https://www.gerring.com"
+    "https://www.gerring.com",
     "https://08trafiken.se"
 	  
   ]
